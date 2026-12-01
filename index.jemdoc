@@ -1,0 +1,130 @@
+# jemdoc: menu{MENU}{index.html}, showsource
+= Zhongyuan Lyu
+
+~~~
+{}{img_left}{appendix/profile.JPG}{alt text}{180px}{240px}{}
+Lecturer in Business Analytics
+\n The University of Sydney Business School
+
+Room 407 Codrington Building H69
+\n The University of Sydney NSW 2008
+
+Email: zhongyuan.lyu (AT) sydney (DOT) edu (DOT) au
+
+[https://scholar.google.ca/citations?user=ZFIUg8oAAAAJ&hl=en \[Google Scholar\]]
+
+
+~~~
+
+
+I am currently a Lecturer (Assistant Professor) in the [https://www.sydney.edu.au/business/schools/school-of-business-analytics-and-marketing.html School of Business Analytics and Marketing] at the [https://www.sydney.edu.au/business University of Sydney Business School].  Previously, I was a postdoctoral research scientist in the [https://datascience.columbia.edu Data Science Institute] at [https://www.columbia.edu Columbia University], mentored by Prof. [https://yuqigu.github.io/ Yuqi Gu] and Prof. [https://kw2934.github.io/ Kaizheng Wang]. I received my Ph.D. degree in 2023 from the [https://www.math.hkust.edu.hk Department of Mathematics] at the [https://hkust.edu.hk Hong Kong University of Science and Technology], advised by Prof. [https://www.sta.cuhk.edu.hk/peoples/dxia/ Dong Xia].
+
+I am broadly interested in developing methods and theories for high-dimensional matrix / tensor data with latent structures. 
+
+== News
+- 09-2026: Honored to receive the 2027 Emerging Scholar Research Fellowship award from The University of Sydney Business School.
+
+- 03-2026: Our paper ``Adaptive Transfer Clustering: A Unified Framework" is accepted by /Journal of the American Statistical Association/.
+
+- 01-2026: Our paper ``Spectral Clustering with Likelihood Refinement for High-dimensional Latent Class Recovery" is accepted by /Psychometrika/.
+
+- 06-2025: My research was featured by the Columbia Data Science Institute: "[https://datascience.columbia.edu/news/genomic-data-voting-records-search-structure-worlds-messiest-datasets From Genomic Data to Voting Records: A Search for Structure in the World’s Messiest Datasets]".
+
+- 06-2025: Our paper ``Optimal Clustering by Lloyd Algorithm for Low-Rank Mixture Model" is accepted by /Journal of the Royal Statistical Society: Series B/.
+
+== Technical Reports
+($*$: author names are sorted alphabetically)
+- *[https://arxiv.org/abs/2611.30006 Sequential Selection against an Adaptive Opponent]*
+\n Zhongyuan Lyu$^\\ast$ and Xiaocong Xu$^\\ast$
+\n arXiv preprint:2611.30006. 
+\n
+
+
+- *[https://arxiv.org/abs/2608.18953 Mixed Membership Model of Low-rank Matrices with Multimodal Extension]*
+\n David Snider, Zhongyuan Lyu, Jian Kang and Yuqi Gu
+\n arXiv preprint:2608.18953. 
+\n
+
+
+- *[https://arxiv.org/abs/2512.02866 Spectral Joint Subspace Estimation for Heterogeneous Multi-View Data: Geometry and Reweighting]*
+\n Jingyang Li$^\\ast$ and Zhongyuan Lyu$^\\ast$
+\n arXiv preprint:2512.02866. 
+\n
+
+
+- *[https://arxiv.org/abs/2508.15675 Weak Factor Analysis via Temporally Weighted PCA]*
+\n Zhongyuan Lyu and Ming Yuan
+\n arXiv preprint:2508.15675. 
+\n
+
+
+
+- *[https://arxiv.org/abs/2311.15598 Optimal Clustering of Multi-layer Networks under Mixture Block Models]*
+\n Zhongyuan Lyu, Ting Li and Dong Xia 
+\n arXiv preprint:2311.15598. 
+\n
+
+
+- *[https://arxiv.org/abs/2302.04437 rMultiNet: An R Package For Multilayer Networks Analysis]*
+\n Ting Li$^\\ast$, Zhongyuan Lyu$^\\ast$, Chenyu Ren$^\\ast$ and Dong Xia$^\\ast$
+\n arXiv preprint:2302.04437. [https://github.com/ChenyuzZZ73/rMultiNet \[code\]]
+\n
+
+== Publications
+
+- *[https://arxiv.org/abs/2410.21263 Adaptive Transfer Clustering: A Unified Framework]*
+\n Yuqi Gu$^\\ast$, Zhongyuan Lyu$^\\ast$ and Kaizheng Wang$^\\ast$
+\n /Journal of the American Statistical Association/, 2026+. 
+\n
+
+
+- *[https://doi.org/10.1017/psy.2026.10095 Spectral Clustering with Likelihood Refinement for High-dimensional Latent Class Recovery]*
+\n Zhongyuan Lyu and Yuqi Gu
+\n /Psychometrika/, 91(2), 695-723, 2026. 
+\n
+
+
+- *[https://academic.oup.com/jrsssb/article/88/1/43/8185948 Optimal Clustering by Lloyd Algorithm for Low-Rank Mixture Model]*
+\n Zhongyuan Lyu and Dong Xia
+\n /Journal of the Royal Statistical Society: Series B/, 88(1), 43-65, 2026. 
+\n
+
+
+- *[https://www.tandfonline.com/doi/full/10.1080/01621459.2025.2455198 Degree-heterogeneous Latent Class Analysis for High-dimensional Discrete Data]*
+\n Zhongyuan Lyu, Ling Chen and Yuqi Gu 
+\n /Journal of the American Statistical Association/, 120(552), 2435-2448, 2025. 
+\n
+
+
+- *[https://projecteuclid.org/journals/annals-of-statistics/volume-51/issue-2/Optimal-estimation-and-computational-limit-of-low-rank-Gaussian-mixtures/10.1214/23-AOS2264.full Optimal Estimation and Computational Limit of Low-rank Gaussian Mixtures]*
+\n Zhongyuan Lyu and Dong Xia
+\n /Annals of Statistics/, 51(2), 646-667, 2023. 
+\n
+
+
+- *[https://www.tandfonline.com/doi/full/10.1080/10618600.2022.2164289 Latent Space Model for Higher-order Networks and Generalized Tensor Decomposition]*
+\n Zhongyuan Lyu, Dong Xia and Yuan Zhang
+\n /Journal of Computational and Graphical Statistics/, 32(4), 1320-1336, 2023. 
+\n
+
+
+- *[https://projecteuclid.org/journals/annals-of-statistics/volume-49/issue-6/Community-detection-on-mixture-multilayer-networks-via-regularized-tensor-decomposition/10.1214/21-AOS2079.full Community Detection on Mixture Multi-layer Networks via Regularized Tensor Decomposition]*
+\n Bing-Yi Jing$^\\ast$, Ting Li$^\\ast$, Zhongyuan Lyu$^\\ast$ and Dong Xia$^\\ast$
+\n /Annals of Statistics/, 49(6), 3181-3205, 2021.
+
+== Education
+
+- 2023 Ph.D. in Mathematics, Hong Kong University of Science and Technology
+- 2019 M.S. in Applied Statistics, University of Michigan, Ann Arbor
+- 2017 B.S. in Statistics, Fudan University
+
+~~~
+{}{raw}
+<p style="text-align:center;">
+  <a href="https://mapmyvisitors.com/web/1c9o4" title="Visit tracker">
+    <img
+      src="https://mapmyvisitors.com/map.png?cl=ffffff&amp;w=300&amp;t=n&amp;d=NAWrOPXlKffqft5TRrnhIzlXmPduGaYa5byVJWDxhnQ" width="300"
+      alt="World map of visitors to this site" />
+  </a>
+</p>
+~~~
